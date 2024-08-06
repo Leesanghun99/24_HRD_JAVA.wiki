@@ -105,3 +105,9 @@ name = scan.nextLine(); 문자는 넥스트라인 추천
 		
 		y = scan.nextInt();
 
+
+
+[사칙연산](https://github.com/Leesanghun99/24_HRD_JAVA/commit/3cc6af58a8505390ed7d3ec4f5a9291c0f671b1f)
+
+
+[만 나이 계산](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/%EB%A7%8C%EB%82%98%EC%9D%B4%20%EA%B3%84%EC%82%B0)
