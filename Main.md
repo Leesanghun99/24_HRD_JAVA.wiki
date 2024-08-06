@@ -7,3 +7,5 @@
 
 * 1. 자바 환경설정
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
+
+[첫번째 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Hello.java)
