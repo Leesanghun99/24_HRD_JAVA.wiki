@@ -154,3 +154,21 @@ while 문이 처음 실행될 때 ①조건식을 평가. 평가 결과가 true�
 [if문 성적프로그램 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/IfExam.java)
 
 [[if문 구매자,판매자 예제]](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/IfExam3.java)
+
+[for문 예제1](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/ForExam1.java)
+
+[for문 예제2](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/ForExam2.java)
+
+[while문 예제1](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/WhileExam3.java)
+
+[while문 예제2](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/WhileExam4.java)
+
+[while문 예제3](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/WhileExam5.java)
+
+[DoWhile문 예제1](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/DoWhileExam6.java)
+
+[DoWhile문 예제2](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/DoWhileExam7.java)
+
+[Random문 예제1](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/RandomExam.java)
+
+[랜덤문 예제2 (가위바위보)](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Game.java)
