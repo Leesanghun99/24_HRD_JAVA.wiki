@@ -174,3 +174,5 @@ while 문이 처음 실행될 때 ①조건식을 평가. 평가 결과가 true�
 [Random문 예제1](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/RandomExam.java)
 
 [랜덤문 예제2 (가위바위보)](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Game.java)
+
+[객체, 연결문 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/RefType.java)
