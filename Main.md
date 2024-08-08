@@ -178,7 +178,7 @@ while 문이 처음 실행될 때 ①조건식을 평가. 평가 결과가 true�
 [객체, 연결문 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/RefType.java)
 
 
-### 자바 03
+## 자바 03
 
 
 24.08.08
