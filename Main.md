@@ -212,10 +212,13 @@ while 문이 처음 실행될 때 ①조건식을 평가. 평가 결과가 true�
 
 
 메소드에서 반환을 할때는 무조건 (return)을 포함해야한다.
+
 int add(int x, int y) {
 		return x + y;
 	}
-#3일차 예제들
+
+
+# 3일차 예제들
 
 [1](https://github.com/Leesanghun99/24_HRD_JAVA/blob/e3fc7afef64f2db0d8c8da1a09db713f2e9d6f79/ArrayCreatByValueListExample.java)
 
