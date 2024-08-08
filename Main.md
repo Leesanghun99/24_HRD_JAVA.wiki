@@ -215,7 +215,22 @@ while 문이 처음 실행될 때 ①조건식을 평가. 평가 결과가 true�
 int add(int x, int y) {
 		return x + y;
 	}
-
-
+3일차 예제들
+[1](https://github.com/Leesanghun99/24_HRD_JAVA/blob/e3fc7afef64f2db0d8c8da1a09db713f2e9d6f79/ArrayCreatByValueListExample.java)
+[2](https://github.com/Leesanghun99/24_HRD_JAVA/blob/e3fc7afef64f2db0d8c8da1a09db713f2e9d6f79/ArrayCreatByValueListExample2.java)
+[3](https://github.com/Leesanghun99/24_HRD_JAVA/blob/e3fc7afef64f2db0d8c8da1a09db713f2e9d6f79/ArrayCreatByValueListExample3.java)
+[4](https://github.com/Leesanghun99/24_HRD_JAVA/blob/e3fc7afef64f2db0d8c8da1a09db713f2e9d6f79/Solution.java)
+[5](https://github.com/Leesanghun99/24_HRD_JAVA/blob/e3fc7afef64f2db0d8c8da1a09db713f2e9d6f79/Week.java)
+[6](https://github.com/Leesanghun99/24_HRD_JAVA/blob/e3fc7afef64f2db0d8c8da1a09db713f2e9d6f79/WeekExample.java)
+[7](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/Calculator.java)
+[8](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/CalculatorTest.java)
+[9](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/Car.java)
+[10](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/CarExam.java)
+[11](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/JopApp.java)
+[12](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/Member.java)
+[13](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/MemberService.java)
+[14](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/MemberServiceTest.java)
+[15](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/MemberTest1.java)
+[16](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/Person.java)
 
 
