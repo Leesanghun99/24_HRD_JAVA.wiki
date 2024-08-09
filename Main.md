@@ -302,6 +302,39 @@ protected 접근 제한자
 필드 다형성
 - 필드 타입은 동일하지만, 대입되는 객체가 달라져서 실행 결과가 다양하게 나올 수 있는 것
 
-# 오늘 예제들
+# 4일차 예제
+[계좌 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Account.java)
+
+[계좌 예제2](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Account1.java)
+
+[은행 어플 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/BankApplication.java)
+
+[은행 어플 예제2](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/BankApplication1.java)
+
+[자동차 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/CarExample.java)
+
+[게임 캐릭터, 스킬만들기(게임예제)](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/GameCharacterTest.java)
+
+[고용어플 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/JobApp.java)
+
+[타이어 자식 예제(한국)](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/HankookTire.java)
+
+[타이어 자식 예제(금호)](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/KumhoTire.java)
+
+[타이어 부모 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Tire.java)
+
+[메인 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Main.java)
+
+[메인 테스트 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Maintest.java)
+
+[Person 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Person.java)
+
+[Phone 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Phone.java)
+
+[스마트폰 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/SmartPhone.java)
+
+
+
+
 
 
