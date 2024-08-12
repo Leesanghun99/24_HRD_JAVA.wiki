@@ -109,11 +109,15 @@ name = scan.nextLine(); 문자는 넥스트라인 추천
 		y = scan.nextInt();
 
 
+## 1일차 예제
 
 [사칙연산](https://github.com/Leesanghun99/24_HRD_JAVA/commit/3cc6af58a8505390ed7d3ec4f5a9291c0f671b1f)
 
 
 [만 나이 계산](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/%EB%A7%8C%EB%82%98%EC%9D%B4%20%EA%B3%84%EC%82%B0)
+
+
+
 
 
 # 자바 02
@@ -152,6 +156,9 @@ while 문이 처음 실행될 때 ①조건식을 평가. 평가 결과가 true�
 ②실행문이 모두 실행되면 조건식으로 되돌아가서 ①조건식을 다시 평가. 다시 조건식이 true라면 ② → ①로 진행하고, false라면 while 문을 종료.
 조건식에 true를 사용하면 while(true) {...}가 되어서 무한 반복. 이 경우 while 문을 빠져나가기 위한 코드 필요
 
+
+
+## 2일차 예제
 
 [if문 성적프로그램 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/IfExam.java)
 
