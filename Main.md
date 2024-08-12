@@ -1,5 +1,5 @@
 # 객체 지향프로그래밍 기초
-## 자바 01
+# 자바 01
 24.08.06
 
 
@@ -116,7 +116,7 @@ name = scan.nextLine(); 문자는 넥스트라인 추천
 [만 나이 계산](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/%EB%A7%8C%EB%82%98%EC%9D%B4%20%EA%B3%84%EC%82%B0)
 
 
-## 자바 02
+# 자바 02
 
 
 24.08.07
@@ -178,7 +178,7 @@ while 문이 처음 실행될 때 ①조건식을 평가. 평가 결과가 true�
 [객체, 연결문 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/RefType.java)
 
 
-## 자바 03
+# 자바 03
 
 
 24.08.08
@@ -218,7 +218,7 @@ int add(int x, int y) {
 	}
 
 
-# 3일차 예제들
+## 3일차 예제들
 
 [1](https://github.com/Leesanghun99/24_HRD_JAVA/blob/e3fc7afef64f2db0d8c8da1a09db713f2e9d6f79/ArrayCreatByValueListExample.java)
 
@@ -253,7 +253,7 @@ int add(int x, int y) {
 [16](https://github.com/Leesanghun99/24_HRD_JAVA/blob/68befeb2236d6781a392995d831ae95eb205c406/Person.java)
 
 
-## 자바 04
+# 자바 04
 
 
 24.08.09
@@ -303,7 +303,7 @@ protected 접근 제한자
 필드 다형성
 - 필드 타입은 동일하지만, 대입되는 객체가 달라져서 실행 결과가 다양하게 나올 수 있는 것
 
-# 4일차 예제
+## 4일차 예제
 [계좌 예제](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Account.java)
 
 [계좌 예제2](https://github.com/Leesanghun99/24_HRD_JAVA/blob/main/Account1.java)
@@ -336,7 +336,7 @@ protected 접근 제한자
 
 
 
-## 자바 05
+# 자바 05
 
 24.08.12
 
@@ -446,7 +446,7 @@ sealed 인터페이스
 봉인을 헤제한다는 뜻.
 
 
-# 5일차 예제
+## 5일차 예제
 
 
 
