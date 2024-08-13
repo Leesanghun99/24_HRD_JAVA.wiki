@@ -483,6 +483,105 @@ sealed 인터페이스
 
 
 
+# 자바 06
+
+24.08.13
+
+예외와 에러
+- 예외 잘못된 사용 또는 코딩으로 인한 오류
+- 에러와 달리 예외 처리를 통해 계속실행 상태를 유지할 수 있음
+- 일반 예외(Exception) : 컴파일러가 예외 처리 코드 여부를 검사하는 예외
+- 실행 예외(Runtime Exception) : 컴파일러가 예외 처리 코드 여부를 검사하지 않는 예외
+
+예외 처리
+- 예외 발생 시 프로그램의 갑작스러운 종료를 막고 정상 실행을 유지할 수 있게 처리하는 코드
+- 예외 처리 코드는 try-catch-finally 블록으로 구성
+- trycatch-finally 블록은 생성자 내부와 메소드 내부에서 작성
+
+다중 catch로 예외 처리하기
+- catch 블록의 예외 클래스는 try 블록에서 발생된 예외의 종류를 말함.
+해당타입의 예외가 발생하면 catch 블록이 선택되어 실행
+- catch 블록이 여러개라도 catch 블록은 단 하나만 실행됨
+- 처리해야 할 예외 클래스들이 상속 관계에 있을때는 하위 클래스 catch 블록을 먼저 작성하고
+상위클래스 catch 블록을 나중에 작성해야 함
+
+리소스
+- 데이터를 제공하는 객체
+- 리소스는 사용하기 위해 열어야(open)하며, 사용이 끝난 다음에는 닫아야(close)함
+- 리소스를 사용하다가 예외가 발생될 경우에도 안전하게 닫는 것이 중요
+- try-with-resources 블록을 사용하면 예외 발생 여부와 상관없이 리소스를 자동으로 닫아줌
+
+예외 떠넘기기
+- 메소드 내부에서 예외 발생시 throws 키워드를 이용해 메소드를 호출한 곳으로 예외 떠넘기기
+-  throws는 메소드 선언부 끝에 작성, 떠넘길 예외 클래스를 쉼표로 구분해서 나열
+
+입력 스트림과 출력 스트림
+- 프로그램을 기준으로 데이터가 들어오면 입력 스트림, 데이터가 나가면 출력 스트림
+- 프로그램이 다른 프로그램과 데이터를 교환하려면 양쪽 모두 입력 스트림과 출력 스트림이 필요
+- 자바는 데이터 입출력과 관련된 라이브러리를 java.io 패키지에서 제공
+- 바이트 입출력 스트림의 최상위 클래스는 InputStream과 OutputStream
+- 문자 입출력 스트림의 최상위 클래스는 Reader와 Writer
+
+OutputStream
+- OutputStream은 바이트 출력 스트림의 최상위 클래스로 추상 클래스 
+- 모든 바이트 출력 스트림 클래스는 이 OutputStream 클래스를 상속받아서 만들어짐
+- OutputStream 클래스에는 모든 바이트 출력 스트림이 기본적으로 가져야 할 메소드가 정의됨
+
+1 바이트 출력
+- write(int b) 메소드: 매개값 int(4byte)에서 끝 1byte만 출력. 매개변수는 int 타입
+
+바이트 배열 출력
+- write(byte[ ] b) 메소드: 매개값으로 주어진 배열의 모든 바이트를 출력
+- 배열의 일부분을 출력하려면 write(byte[ ] b, int off, int len) 메소드를 사용 
+
+InputStream
+- InputStream은 바이트 입력 스트림의 최상위 클래스로, 추상 클래스 
+- 모든 바이트 입력 스트림은 InputStream 클래스를 상속받아 만들어짐
+- InputStream 클래스에는 바이트 입력 스트림이 기본적으로 가져야 할 메소드가 정의됨 
+
+1 바이트 입력
+- read() 메소드: 입력 스트림으로부터 1byte를 읽고 int(4byte) 타입으로 리턴. 리턴된 4byte 중 끝 1byte에만 데이터가 들어 있음 
+- 더 이상 입력 스트림으로부터 바이트를 읽을 수 없다면 read() 메소드는 -1을 리턴. 읽을 수 있는 마지막 바이트까지 반복해서 한 바이트씩 읽을 수 있음
+
+바이트 배열로 읽기
+- read(byte[ ] b) 메소드: 입력 스트림으로부터 주어진 배열의 길이만큼 바이트를 읽고 배열에 저장한 다음 읽은 바이트 수를 리턴
+- read(byte[ ] b)도 입력 스트림으로부터 바이트를 더 이상 읽을 수 없다면 -1을 리턴. 읽을 수 있는 마지막 바이트까지 반복해서 읽을 수 있음 
+
+문자 출력
+- Writer는 문자 출력 스트림의 최상위 클래스로, 추상 클래스. 모든 문자 출력 스트림 클래스는 Writer 클래스를 상속받아서 만들어짐
+- Writer 클래스에는 모든 문자 출력 스트림이 기본적으로 가져야 할 메소드가 정의됨
+
+## 6일차 예제
+
+[AccountExample](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/AccountExample.java)
+
+[CellPhone](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/CellPhone.java)
+
+[DataOutputStream](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/DataOutputStream.java)
+
+[FileWriterExample](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/FileWriterExample.java)
+
+[IShop](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/IShop.java)
+
+[InsufficientException](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/InsufficientException.java)
+
+[MyShop](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/MyShop.java)
+
+[PayType](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/PayType.java)
+
+[Product](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/Product.java)
+
+[ReadExample](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/ReadExample.java)
+
+[ShopLauncher](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/ShopLauncher.java)
+
+[SmartTv](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/SmartTV.java)
+
+[User](https://github.com/Leesanghun99/24_HRD_JAVA/blob/8ad62672b16a2cf4e0745bf9c6c574e3a07cde82/User.java)
+
+
+
+
 
 
 
