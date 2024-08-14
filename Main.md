@@ -581,6 +581,264 @@ InputStream
 
 
 
+# 자바 06
+
+24.08.14
+
+
+스트림의 특징
+- Fifo구조
+- 단방향(읽는 스트림/ 쓰는 스트림 엄격히 구분)
+- 스트림에 들어간 데이터가 처리되기 전에는스트림을 사용하는 스레드는 블럭킹에 빠진다.
+= 유연한 구조
+
+스트림의 구분
+- 스트림에서 다루는 데이터가 무엇이냐에 따른 구분
+
++--바이트 기반 스트림(1바이트 단위로 데이터가 이동)
+--> XXXOutputStream/InpunStream
+|
++-- 캐릭터기반 스트림(2바이트 단위로 데이터가 이동 )
+--> XXXWriter/Reader 한글 등 텍스트 기반의 데이터를 써야 할때 씀
+
+
+=스트림안에 들어온 데이터를 그대로 내보내느냐, 아님 가공절차를 거친 뒤 내보내느냐.
+|
++--Node Stream : 노드스트림만이 데이터 소스에 직접 연결이 가능하다. 달걀 그대로 내보내는 
+|   스트림 이라면...
++--Filter Stream : 필터스트림은 그 달걀을 가공해서(가령 맥반석 달걀로)
+
+멀티 스레드 개념
+- 프로세스: 운영체제는 실행중인 프로그램을 관리
+- 멀티 태스킹: 두가지 이상의 작업을 동시에 처리하는 것
+- 스레드: 코드의 실행 흐름
+- 멀티 스레드: 두 개의 코드 실행흐름. 두 가지 이상의 작업을 처리
+- 멀티 프로세스 = 프로그램 단위의 멀티 태스킹 / 멀티 스레드 = 프로그램 내부에서의 멀티테스킹
+
+메인 스레드
+- 메인 스레드는 main()메소드의 첫 코드부터 순차적으로 실행
+- main()메소드의 마지막 코드를 실행하거나 return문을 만나면 실행을 종료
+- 메인 스레드는 추가 작업 스레드들을 맏늘어서 실행시킬 수 있음
+- 메인 스레드가 작업 스레드보다 먼저 종료되더라도 작업 스레드가 계속 실행중이라면 프로세스는 종료되지 않음
+
+작업 스레드
+- 멀티 스레드 프로그램을 개발 시 먼저 몇 개의 작업을 병렬로 실행할지 결정하고 각 작업별로 스레드를 생성
+
+Thread 클래스로 직접 생성
+- java.lang 패키지에 있는 Thread 클래스로부터 작업 스레드 객체를 직접 생성하려면 Runnable 구현 객체를 매개값으로 갖는 생성자를 호출
+
+Thread 자식 클래스로 생성
+- Thread 클래스를 상속한 다음 run() 메소드를 재정의해서 스레드가 실행할 코드를 작성하고 객체를 생성
+혹은 Thread 익명 자식 객체를 사용 가능
+
+작업 스레드의 이름
+- 작업 스레드 이름을 Thread-n 대신 다른 이름으로 설정하려면 Thread 클래스의 setName() 메소드 사용
+- 디버깅할 때 어떤 스레드가 작업을 하는지 조사하기 위해 주로 사용
+- 어떤 스레드가 실행하고 있는지 확인하려면 정적 메소드인 currentThread()로 스레드 객체의 참조를 얻은 다음 getName() 메소드로 이름을 출력
+
+스레드 상태
+- 실행 대기 상태: 실행을 기다리고 있는 상태 
+- 실행 상태: CPU 스케쥴링에 따라 CPU를 점유하고 run() 메소드를 실행. 스케줄링에 의해 다시 실행 대기 상태로 돌아갔다가 다른 스레드가 실행 상태 반복
+- 종료 상태: 실행 상태에서 run() 메소드가 종료되어 실행할 코드 없이 스레드의 실행을 멈춘 상태
+
+일시 정지 상태
+- 스레드가 실행할 수 없는 상태
+- 스레드가 다시 실행 상태로 가기 위해서는 일시 정지 상태에서 실행 대기 상태로 가야야 함 
+- Thread 클래스의 sleep() 메소드: 실행 중인 스레드를 일정 시간 멈추게 함
+- 매개값 단위는 밀리세컨드(1/1000)
+
+다른 스레드에게 실행 양보
+- yield() 메소드: 실행되는 스레드는 실행 대기 상태로 돌아가고, 다른 스레드가 실행되도록 양보 
+- 무의미한 반복을 막아 프로그램 성능 향상
+
+입력 스트림과 출력 스트림
+- 프로그램을 기준으로 데이터가 들어오면 입력 스트림, 데이터가 나가면 출력 스트림
+- 프로그램이 다른 프로그램과 데이터를 교환하려면 양쪽 모두 입력 스트림과 출력 스트림이 필요
+- 바이트 스트림: 그림, 멀티미디어, 문자 등 모든 종류의 데이터를 입출력할 때 사용
+- 문자 스트림: 문자만 입출력할 때 사용
+
+입출력 스트림
+- 자바는 데이터 입출력과 관련된 라이브러리를 java.io 패키지에서 제공
+- 바이트 입출력 스트림의 최상위 클래스는 InputStream과 OutputStream
+- 문자 입출력 스트림의 최상위 클래스는 Reader와 Writer
+
+OutputStream
+- OutputStream은 바이트 출력 스트림의 최상위 클래스로 추상 클래스 
+- 모든 바이트 출력 스트림 클래스는 이 OutputStream 클래스를 상속받아서 만들어짐
+- OutputStream 클래스에는 모든 바이트 출력 스트림이 기본적으로 가져야 할 메소드가 정의됨
+
+1 바이트 출력
+- write(int b) 메소드: 매개값 int(4byte)에서 끝 1byte만 출력. 매개변수는 int 타입
+
+바이트 배열 출력
+- write(byte[ ] b) 메소드: 매개값으로 주어진 배열의 모든 바이트를 출력
+- 배열의 일부분을 출력하려면 write(byte[ ] b, int off, int len) 메소드를 사용 
+
+InputStream
+- InputStream은 바이트 입력 스트림의 최상위 클래스로, 추상 클래스 
+- 모든 바이트 입력 스트림은 InputStream 클래스를 상속받아 만들어짐
+- InputStream 클래스에는 바이트 입력 스트림이 기본적으로 가져야 할 메소드가 정의됨 
+
+1 바이트 입력
+- read() 메소드: 입력 스트림으로부터 1byte를 읽고 int(4byte) 타입으로 리턴. 리턴된 4byte 중 끝 1byte에만 데이터가 들어 있음 
+- 더 이상 입력 스트림으로부터 바이트를 읽을 수 없다면 read() 메소드는 -1을 리턴. 읽을 수 있는 마지막 바이트까지 반복해서 한 바이트씩 읽을 수 있음
+
+바이트 배열로 읽기
+- read(byte[ ] b) 메소드: 입력 스트림으로부터 주어진 배열의 길이만큼 바이트를 읽고 배열에 저장한 다음 읽은 바이트 수를 리턴
+- read(byte[ ] b)도 입력 스트림으로부터 바이트를 더 이상 읽을 수 없다면 -1을 리턴. 읽을 수 있는 마지막 바이트까지 반복해서 읽을 수 있음 
+
+문자 출력
+- Writer는 문자 출력 스트림의 최상위 클래스로, 추상 클래스. 모든 문자 출력 스트림 클래스는 Writer 클래스를 상속받아서 만들어짐
+- Writer 클래스에는 모든 문자 출력 스트림이 기본적으로 가져야 할 메소드가 정의됨
+
+Reader
+- Reader는 문자 입력 스트림의 최상위 클래스로, 추상 클래스
+- 모든 문자 입력 스트림 클래스는 Reader 클래스를 상속받아서 만들어짐
+- Reader 클래스에는 문자 입력 스트림이 기본적으로 가져야 할 메소드가 정의됨
+
+Reader
+- Reader는 문자 입력 스트림의 최상위 클래스로, 추상 클래스
+- 모든 문자 입력 스트림 클래스는 Reader 클래스를 상속받아서 만들어짐
+- Reader 클래스에는 문자 입력 스트림이 기본적으로 가져야 할 메소드가 정의됨
+
+보조 스트림
+- 다른 스트림과 연결되어 여러 편리한 기능을 제공해주는 스트림. 자체적으로 입출력을 수행할 수 없기 때문에 입출력 소스로부터 직접 생성된 입출력 스트림에 연결해서 사용
+- 입출력 스트림에 보조 스트림을 연결하려면 보조 스트림을 생성할 때 생성자 매개값으로 입출력 스트림을 제공
+- 보조스트림 변수 = new 보조스트림(입출력스트림);
+- 보조 스트림은 또 다른 보조 스트림과 연결되어 스트림 체인으로 구성할 수 있음
+- 보조스트림2 변수 = new 보조스트림2(보조 스트림1);
+
+InputStream을 Reader로 변환
+- InputStream을 Reader로 변환하려면 InputStreamReader 보조 스트림을 연결
+
+OutputStream을 Writer로 변환
+- OutputStream을 Writer로 변환하려면 OutputStreamWriter 보조 스트림을 연결
+
+메모리 버퍼로 실행 성능을 높이는 보조 스트림
+- 프로그램이 중간에 메모리 버퍼buffer와 작업해서 실행 성능 향상 가능
+- 출력 스트림의 경우 직접 하드 디스크에 데이터를 보내지 않고 메모리 버퍼에 데이터를 보냄으로써 출력 속도를 향상. 입력 스트림에서도 버퍼를 사용하면 읽기 성능 향상
+- 바이트 스트림에는 BufferedInputStream, BufferedOutputStream이 있고 문자 스트림에는 BufferedReader, BufferedWriter가 있음
+
+기본 타입 스트림
+- 바이트 스트림에 DataInputStream과 DataOutputStream 보조 스트림을 연결하면 기본 타입(boolean, char, short, int, long, float, double) 값을 입출력할 수 있음
+
+PrintStream과 PrintWriter
+- 프린터와 유사하게 출력하는 print(), println(), printf() 메소드를 가진 보조 스트림 
+- PrintStream은 바이트 출력 스트림과 연결되고, PrintWriter는 문자 출력 스트림과 연결
+
+직렬화와 역직렬화
+- 직렬화: 메모리에 생성된 객체를 파일 또는 네트워크로 출력하기 위해 필드값을 일렬로 늘어선 바이트로 변경하는 것
+- 역직렬화: 직렬화된 바이트를 객체의 필드값으로 복원하는 것.
+- ObjectOutputStream은 바이트 출력 스트림과 연결되어 객체를 직렬화하고, ObjectInputStream은 바이트 입력 스트림과 연결되어 객체로 복원하는 역직렬화
+
+Serializable 인터페이스
+- 멤버가 없는 빈 인터페이스이지만, 객체를 직렬화할 수 있다고 표시하는 역할
+- 인스턴스 필드값은 직렬화 대상. 정적 필드값과 transient로 선언된 필드값은 직렬화에서 제외되므로 출력되지 않음
+
+serialVersionUID 필드
+- 직렬화할 때 사용된 클래스와 역직렬화할 때 사용된 클래스는 동일한 클래스여야 함 
+- 클래스 내용이 다르더라도 두 클래스가 동일한 serialVersionUID 상수값을 가지면 역직렬화 가능 
+
+File 클래스
+- File 클래스로부터 File 객체를 생성
+- exists() 메소드가 false를 리턴할 경우, 다음 메소드로 파일 또는 폴더를 생성
+
+Files 클래스
+- Files 클래스는 정적 메소드로 구성되어 있기 때문에 File 클래스처럼 객체로 만들 필요 없음
+- Files의 정적 메소드는 운영체제의 파일 시스템에게 파일 작업을 수행하도록 위임
+
+네트워크
+- 네트워크: 여러 컴퓨터들을 통신 회선으로 연결한 것
+- LAN: 가정, 회사, 건물, 특정 영역에 존재하는 컴퓨터를 연결한 것 
+- WAN: LAN을 연결한 것 = 인터넷
+
+서버와 클라이언트
+- 서버: 서비스를 제공하는 프로그램을 
+- 클라이언트: 서비스를 요청하는 프로그램
+- 먼저 클라이언트가 서비스를 요청하고, 서버는 처리 결과를 응답으로 제공
+
+IP 주소
+- IP 주소: 네트워크 어댑터(LAN 카드)마다 할당되는 컴퓨터의 고유한 주소
+- ipconfig(윈도우), ifconfig(맥OS ) 명령어로 네트워크 어댑터에 어떤 IP 주소가 부여되어 있는지 확인
+- 프로그램은 DNS를 이용해서 컴퓨터의 IP 주소를 검색
+
+Port 번호
+- 운영체제가 관리하는 서버 프로그램의 연결 번호. 서버 시작 시 특정 Port 번호에 바인딩
+
+InetAddress
+- 자바는 IP 주소를 java.net 패키지의 InetAddress로 표현
+- 로컬 컴퓨터의 InetAddress를 얻으려면 InetAddress.getLocalHost() 메소드를 호출
+- getByName ( ) 메소드는 DNS에서 도메인 이름으로 등록된 단 하나의 IP 주소를 가져오고, getAllByName() 메소드는 등록된 모든 IP 주소를 배열로 가져옴
+- InetAddress 객체에서 IP 주소를 얻으려면 getHostAddress () 메소드를 호출
+
+TCP
+- TCP는 연결형 프로토콜로, 상대방이 연결된 상태에서 데이터를 주고 받는 전송용 프로토콜
+- 클라이언트가 연결 요청을 하고 서버가 연결을 수락하면 통신 회선이 고정되고, 데이터는 고정 회선을 통해 전달. TCP는 보낸 데이터가 순서대로 전달되며 손실이 발생하지 않음
+- ServerSocket은 클라이언트의 연결을 수락하는 서버 쪽 클래스이고, Socket은 클라이언트에서 연결 요청할 때와 클라이언트와 서버 양쪽에서 데이터를 주고 받을 때 사용되는 클래스
+
+TCP 서버
+- TCP 서버 프로그램을 개발하려면 우선 ServerSocket 객체를 생성
+- 기본 생성자로 객체를 생성하고 Port 바인딩을 위해 bind() 메소드를 호출해도 ServerSocket 생성
+- 여러 개의 IP가 할당된 서버 컴퓨터에서 특정 IP에서만 서비스를 하려면 InetSocketAddress의 첫 번째 매개값으로 해당 IP를 줌
+- Port가 이미 다른 프로그램에서 사용 중이라면 BindException이 발생. 다른 Port로 바인딩하거나 Port를 사용 중인 프로그램을 종료하고 다시 실행해야 함
+- ServerSocket이 생성되면 연결 요청을 수락을 위해 accept( ) 메소드를 실행
+- accept()는 클라이언트가 연결 요청하기 전까지 블로킹(실행 멈춘 상태) 클라이언트의 연결 요청이 들어오면 블로킹이 해제되고 통신용 Socket을 리턴
+- 리턴된 Socket을 통해 연결된 클라이언트의 IP 주소와 Port 번호를 얻으려면 getRemoteSocketAddress ( ) 메소드를 호출해서 InetSocketAddress를 얻은 다음 getHostName()과 getPort() 메소드를 호출
+- ServerSocket의 close() 메소드를 호출해서 Port 번호를 언바이딩해야 서버 종료
+
+TCP 클라이언트
+- 클라이언트가 서버에 연결 요청을 하려면 Socket 객체를 생성할 때 생성자 매개값으로 서버 IP 주소와 Port 번호를 제공 
+- 로컬 컴퓨터에서 실행하는 서버로 연결 요청을 할 경우에는 IP 주소 대신 localhost 사용 가능
+- 도메인 이름을 사용하려면 DNS에서 IP 주소를 검색하는 생성자 매개값으로 InetSocketAddress 제공
+- 기본 생성자로 Socket을 생성한 후 connect() 메소드로 연결 요청 가능
+
+입출력 스트림으로 데이터 주고 받기
+- 클라이언트가 연결 요청(connect() )을 하고 서버가 연결 수락(accept())했다면, 양쪽의 Socket 객체로부터 각각 InputStream과 OutputStream을 얻을 수 있다.
+- 상대방에게 데이터를 보낼 때에는 보낼 데이터를 byte[ ] 배열로 생성하고, 이것을 매개값으로 해서 OutputStream의 write() 메소드를 호출
+- 문자열을 좀 더 간편하게 보내고 싶다면 보조 스트림인 DataOutputStream을 연결해서 사용
+- 데이터를 받기 위해서는 받은 데이터를 저장할 byte[ ] 배열을 하나 생성하고, 이것을 매개값으로 해서 InputStream의 read() 메소드를 호출 
+- read() 메소드는 읽은 데이터를 byte[ ] 배열에 저장하고 읽은 바이트 수를 리턴
+- 문자열을 좀 더 간편하게 받고 싶다면 보조 스트림인 DataInputStream을 연결해서 사용
+
+
+## 6일차 예제
+
+[CliendExample](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/ClientExample.java)
+
+[ConsolChatServer](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/ConsolChatServer.java)
+
+[EchoClient](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/EchoClient.java)
+
+[EchoServer](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/EchoServer.java)
+
+[FileCopyAndConsoleOut](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/FileCopyAndConsoleOut.java)
+
+[FileExample](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/FileExample.java)
+
+[FileOut](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/FileOut.java)
+
+[InetAddressExam](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/InetAddressExam.java)
+
+[InputStreamTest](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/InputStreamTest.java)
+
+[ServerExample](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/ServerExample.java)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
