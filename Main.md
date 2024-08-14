@@ -581,7 +581,7 @@ InputStream
 
 
 
-# 자바 06
+# 자바 07
 
 24.08.14
 
@@ -801,7 +801,7 @@ TCP 클라이언트
 - 문자열을 좀 더 간편하게 받고 싶다면 보조 스트림인 DataInputStream을 연결해서 사용
 
 
-## 6일차 예제
+## 7일차 예제
 
 [CliendExample](https://github.com/Leesanghun99/24_HRD_JAVA/blob/6513999f28a2647ba652b3b3bdb17a34bbbed944/ClientExample.java)
 
