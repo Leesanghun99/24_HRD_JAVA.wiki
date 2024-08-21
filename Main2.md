@@ -6,7 +6,7 @@
 
 1. 자바 개발도구설치 - JDK(JAVA SE)
 2. 안드로이드 SDK 설치(JAVA EE)
-3. 에뮬려이터 설치
+3. 에뮬레이터 설치
 
 Android 스튜디오는 Google에서 빌드하고 배포하는 Android 앱 개발용 공식 통합 개발 환경(IDE)이다
 
