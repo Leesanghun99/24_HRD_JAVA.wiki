@@ -28,7 +28,7 @@ activity_main.xml 저장위치는 res > layout 폴더
 MainActivity.java 저장위치는 java > myaplication 폴더
 
 
-#DAY 02
+# DAY 02
 
 24.08.22
 
