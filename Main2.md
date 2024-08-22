@@ -28,6 +28,41 @@ activity_main.xml 저장위치는 res > layout 폴더
 MainActivity.java 저장위치는 java > myaplication 폴더
 
 
+#DAY 02
+
+24.08.22
+
+
+
+< />태그인데 태그는 열면(열린태그) 닫는다(닫힌태그)
+
+xmlns(xml namespace) = xmlns:<name>=<"url">
+activity_main.xml 저장위치는 res > layout 폴더
+MainActivity.java 저장위치는
+
+
+<LinearLayout 을 쓸때는 android:orientation="vertical" 를 써야한다.
+
+클래스란?
+클래스는 프로그램에서 사용될 객체의 틀을 정의하며, 객체를 생성하기 위한 설계도 역할
+
+인터페이스(interface)란?
+자식 클래스가 여러 부모 클래스를 상속받을 수 있다면, 다양한 동작을 수행할 수 있다는 장점을 가지게 될 것이다.
+하지만 클래스를 이용하여 다중 상속을 할 경우 메소드 출처의 모호성 등 여러 가지 문제가 발생할 수 있어 자바에서는 클래스를 통한 다중 상속은 지원하지 않는다.
+
+메소드(method)란?
+(함수의 한 종류)어떠한 문제를 처리하기 위한 방법을 소스 코드로 묶어놓고 필요(호출)에 따라 동작하는 기능 정도로 생각할 수 있다.(다른 언어에서는 함수(function)으로 불린다.)
+
+Button : 이벤트 발생-> 메세지 전송 또는 화면 전환등 어떤 동작을 구현한다 -> 리스너
+Listense라는 이름의 인터페이스를 제공
+Button을 생성한 후에 onClickListener을 구현하고 각 이벤트처리 
+button.setOnClickListener(new View.OnClickListener( )){ }
+
+함수/메소드
+클래스/인터페이스
+선언/정의/호출
+변수/함수
+
 
 
 
