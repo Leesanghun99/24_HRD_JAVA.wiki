@@ -71,6 +71,10 @@ button.setOnClickListener(new View.OnClickListener( )){ }
 선언/정의/호출
 변수/함수
 
+## DAY02 예제
+
+
+
 
 # DAY03
 
@@ -107,6 +111,50 @@ static이라는 키워드가 붙으면?
 
 -과제
 EditView로 입력받은 값을 제곱하여 TextView로 출력하세요..... ㅠㅠ
+
+
+
+## DAY03 예제
+
+
+
+
+# DAY04
+
+
+*액티비티 전환
+Intent클래스
+// 인텐트 객체 생성
+Intent intent = new Intent(FirstScreen.this, SeccondScreen.class);
+//새로운 화면 생성요청
+startActivity(intent);
+
+int a = 10;
+
+manifests -> AndroidManifest 파일에 만들어놓은 엑티비티 파일들이 들어가있어야한다.
+
+바로가기: Intent.FLAG_ACTIVITY_CLEAR_TOP
+
+데이터전달: putExtra("key", value);
+
+*Application class
+- 모든 Activity들은 Application에 언제나 접근 가능
+  공통된 데이터를 여기에 저장, 로그인, db정보, 네트워크 소켓
+  android.app.Application Class를 상속받아서 사용한다.
+  MyApplication myApplication = (MyApplication) getApplicationContext();
+  onCreat(); onLowMemory(); onConfigurationChanged();
+
+Getter, Setter
+
+과제
+
+ID를 입력하고 ID버튼을 누르면 저장된 ID가 subActivity에 출력되게 하시오...
+  
+
+
+## DAY04 예제
+
+
 
 
 
