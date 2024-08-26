@@ -28,6 +28,14 @@ activity_main.xml 저장위치는 res > layout 폴더
 MainActivity.java 저장위치는 java > myaplication 폴더
 
 
+## DAY01 예제
+
+[MyApplication](https://github.com/Leesanghun99/24_HRD_JAVA/blob/b6c5a574d7430dc9c406d82c79096043e868c340/MyApplication.zip)
+
+[MyApplication2](https://github.com/Leesanghun99/24_HRD_JAVA/blob/b6c5a574d7430dc9c406d82c79096043e868c340/MyApplication2.zip)
+
+
+
 # DAY02
 
 24.08.22
