@@ -156,7 +156,7 @@ ID를 입력하고 ID버튼을 누르면 저장된 ID가 subActivity에 출력�
 
 
 
-# Day05
+# DAY05
 
 
 progressBar
@@ -173,7 +173,7 @@ progressBar
 - 공유자원에 동시에 접근하면 문제가 발생된다.
 
 
-## Day05 예제
+## DAY05 예제
  
 
 
