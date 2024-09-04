@@ -107,9 +107,15 @@ print(‘음수 또는 0이다!’)
 
 ## DAY01 예제
 
+[Hello world](https://github.com/Leesanghun99/24_HRD_JAVA/blob/dd47b4d1f60a7c0d67ee9f07b58f14c849ee1bc7/Helloworld.py)
 
+[Ex001](https://github.com/Leesanghun99/24_HRD_JAVA/blob/dd47b4d1f60a7c0d67ee9f07b58f14c849ee1bc7/Ex001.py)
 
+[Ex002](https://github.com/Leesanghun99/24_HRD_JAVA/blob/dd47b4d1f60a7c0d67ee9f07b58f14c849ee1bc7/Ex002.py)
 
+[Ex003](https://github.com/Leesanghun99/24_HRD_JAVA/blob/dd47b4d1f60a7c0d67ee9f07b58f14c849ee1bc7/Ex003.py)
+
+[Ex005](https://github.com/Leesanghun99/24_HRD_JAVA/blob/dd47b4d1f60a7c0d67ee9f07b58f14c849ee1bc7/Ex005.py)
 
 
 
