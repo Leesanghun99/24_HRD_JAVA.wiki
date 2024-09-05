@@ -164,5 +164,9 @@ not 조건
 
 ## DAY02 예제
 
+[Ex006](https://github.com/Leesanghun99/24_HRD_JAVA/blob/7e1e608d01296a622724c1f365818c6fe656e75e/Ex006.py)
+[Ex007](https://github.com/Leesanghun99/24_HRD_JAVA/blob/7e1e608d01296a622724c1f365818c6fe656e75e/Ex007.py)
+[Ex008](https://github.com/Leesanghun99/24_HRD_JAVA/blob/7e1e608d01296a622724c1f365818c6fe656e75e/Ex008.py)
+[Ex009](https://github.com/Leesanghun99/24_HRD_JAVA/blob/7e1e608d01296a622724c1f365818c6fe656e75e/Ex009.py)
 
 
