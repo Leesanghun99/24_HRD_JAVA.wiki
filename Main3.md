@@ -181,3 +181,60 @@ not 조건
 # DAY03
 
 24.09.06
+
+리스트 : 여러 개의 데이터 값을 하나의 변수에 담을
+수 있는 데이터 구조
+score = [90, 89, 77, 95, 67]
+fruit = ['apple', 'banana', 'orange']
+
+리스트 생성과 요소 읽기
+ː ː 실행 결과
+red
+white
+['green', 'blue', 'black']
+color = ['red', 'green', 'blue', 'black', 'white']
+print(color[0])
+print(color[4])
+print(color[1:4])
+
+튜플이란
+• 튜플 : 리스트의 형태와 사용법이 거의 유사
+• 튜플이 리스트와 다른 점
+1. 튜플에서는 리스트의 대괄호([ ]) 대신에 소괄호(( ))를 사용
+2. 튜플에서는 리스트와는 달리 요소들의 수정과 추가가 불가
+
+
+딕셔너리란?
+• 딕셔너리 : 인덱스를 의미하는 '키'와 자료의 내용인 '
+값'을 이용하여 자료를 관리
+score = {'kor':90, 'eng':89, 'math':95}
+member = {'name':'홍길동', 'age':18, 'phone':'01037873146'}
+
+딕셔너리 기본 구조
+ː ː 실행 결과
+{'name': '황예린', 'age': 22, 'email': 'yerin@codingschool.info'}
+황예린
+22
+길이 : 3
+members = {'name': '황예린', 'age': 22, 'email': 'yerin@codingschool.info'}
+print(members)
+print(members['name'])
+print(members['age'])
+print('길이 : %d' % len(members))
+
+함수란?
+• 함수 : 수학 '함수'의 개념과 영어 단어 function이
+가지는 '기능‘의 의미를 포함
+함수 예 : print(), input(), range(), list(), append(), remove() 등
+
+
+
+## DAY03 예제
+
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+
