@@ -231,10 +231,26 @@ print('길이 : %d' % len(members))
 
 ## DAY03 예제
 
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
+[Ex010](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex010.py)
+
+[Ex011](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex011.py)
+
+[Ex012](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex012.py)
+
+[Ex013](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex013.py)
+
+[Ex014](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex014.py)
+
+[Ex015](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex015.py)
+
+[Ex016](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex016.py)
+
+[Ex017](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex017.py)
+
+[Ex018](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex018.py)
+
+[Ex019](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex019.py)
+
+[Ex020](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex020.py)
+
 
