@@ -1,6 +1,9 @@
 # 인공지능 제어 프로그래밍
 # DAY01
 
+24.09.06
+
+
 print("Hello world") -> argument
 
 자바에는 함수가 없다. 클래스에 종속되지 않기때문에 메소드가 존재한다.
@@ -121,6 +124,8 @@ print(‘음수 또는 0이다!’)
 
 # DAY02
 
+24.09.05
+
 if~ 구문
 if 조건식 :
 <문장1, 2, …>
@@ -173,3 +178,6 @@ not 조건
 [Ex009](https://github.com/Leesanghun99/24_HRD_JAVA/blob/7e1e608d01296a622724c1f365818c6fe656e75e/Ex009.py)
 
 
+# DAY03
+
+24.09.06
