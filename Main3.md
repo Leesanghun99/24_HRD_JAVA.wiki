@@ -254,3 +254,46 @@ print('길이 : %d' % len(members))
 [Ex020](https://github.com/Leesanghun99/24_HRD_JAVA/blob/df210a96402f67aa1919c9a3e18990a66fe16859/Ex020.py)
 
 
+# DAY04
+
+24.09.09
+
+
+함수란?
+• 함수 : 수학 '함수'의 개념과 영어 단어 function이가지는 '기능‘의 의미를 포함
+함수 예 : print(), input(), range(), list(), append(), remove() 등
+
+함수는 항상 위쪽에 있어야 한다.
+
+함수정의
+def 함수명():
+
+함수호출
+함수명()
+
+함수의 종류
+• 사용자 함수 : 사용자가 함수를 직접 정의
+• 내장 함수 : 파이썬 프로그램 설치 시 내장
+print(), input(), range(), list(), append(), remove(), round(), int(), float(), str(), type()
+
+
+
+## DAY04 예제
+
+[Ex021](https://github.com/Leesanghun99/24_HRD_JAVA/blob/87f668efaf7fcfcb5d3898a7eaa77d85013b0b6a/Ex021.py)
+
+[Ex022](https://github.com/Leesanghun99/24_HRD_JAVA/blob/87f668efaf7fcfcb5d3898a7eaa77d85013b0b6a/Ex022.py)
+
+[Ex023](https://github.com/Leesanghun99/24_HRD_JAVA/blob/87f668efaf7fcfcb5d3898a7eaa77d85013b0b6a/Ex023.py)
+
+[Ex024](https://github.com/Leesanghun99/24_HRD_JAVA/blob/87f668efaf7fcfcb5d3898a7eaa77d85013b0b6a/Ex024.py)
+
+[Ex025](https://github.com/Leesanghun99/24_HRD_JAVA/blob/87f668efaf7fcfcb5d3898a7eaa77d85013b0b6a/Ex025.py)
+
+[Ex026](https://github.com/Leesanghun99/24_HRD_JAVA/blob/87f668efaf7fcfcb5d3898a7eaa77d85013b0b6a/Ex026.py)
+
+
+
+
+
+
