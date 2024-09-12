@@ -293,6 +293,22 @@ print(), input(), range(), list(), append(), remove(), round(), int(), float(), 
 [Ex026](https://github.com/Leesanghun99/24_HRD_JAVA/blob/87f668efaf7fcfcb5d3898a7eaa77d85013b0b6a/Ex026.py)
 
 
+# DAY05
+
+24.09.11
+
+
+## DAY05 예제
+
+
+
+# DAY06
+
+24.09.12
+
+
+## DAY06 예제
+
 
 
 
